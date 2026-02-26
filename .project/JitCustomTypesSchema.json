@@ -1,0 +1,111 @@
+{
+  "exportedBy": null,
+  "bundleHash": null,
+  "version": "1.0.0.0",
+  "jitAssemblyCompilerCommands": [
+    {
+      "providerName": "TypedDataTable",
+      "typedDataTableDto": {
+        "id": 1,
+        "idRef": "NExtractDataGeneric`1_1",
+        "hash": "NExtractDataGeneric`1_1|DataTable|1Up6Es7AIggOQIzqgSkcd7Mmkr0jMPgqJnd0uLjvg",
+        "dataType": "System.Data.DataTable, System.Data.Common",
+        "columns": [
+          {
+            "columnName": "Team Name",
+            "dataType": "System.String, System.Private.CoreLib"
+          },
+          {
+            "columnName": "Year",
+            "dataType": "System.String, System.Private.CoreLib"
+          },
+          {
+            "columnName": "Wins",
+            "dataType": "System.String, System.Private.CoreLib"
+          },
+          {
+            "columnName": "Losses",
+            "dataType": "System.String, System.Private.CoreLib"
+          },
+          {
+            "columnName": "OT Losses",
+            "dataType": "System.String, System.Private.CoreLib"
+          },
+          {
+            "columnName": "Win %",
+            "dataType": "System.String, System.Private.CoreLib"
+          },
+          {
+            "columnName": "Goals For (GF)",
+            "dataType": "System.String, System.Private.CoreLib"
+          },
+          {
+            "columnName": "Goals Against (GA)",
+            "dataType": "System.String, System.Private.CoreLib"
+          },
+          {
+            "columnName": "+ / -",
+            "dataType": "System.String, System.Private.CoreLib"
+          }
+        ]
+      },
+      "entityAssemblyKey": {
+        "name": "Studio.Generated.TypedDataTable1",
+        "hash": "NExtractDataGeneric`1_1|DataTable|1vU40Ij9EVzdByL2OErsCS6gqm6tRVXQvquRj7REY",
+        "assemblyName": "Studio.Generated.TypedDataTable1"
+      }
+    },
+    {
+      "providerName": "TypedDataTable",
+      "typedDataTableDto": {
+        "id": 2,
+        "idRef": "NExtractDataGeneric`1_2",
+        "hash": "NExtractDataGeneric`1_2|DataTable|1Up6Es7AIggOQIzqgSkcd7Mmkr0jMPgqJnd0uLjvg",
+        "dataType": "System.Data.DataTable, System.Data.Common",
+        "columns": [
+          {
+            "columnName": "Team Name",
+            "dataType": "System.String, System.Private.CoreLib"
+          },
+          {
+            "columnName": "Year",
+            "dataType": "System.String, System.Private.CoreLib"
+          },
+          {
+            "columnName": "Wins",
+            "dataType": "System.String, System.Private.CoreLib"
+          },
+          {
+            "columnName": "Losses",
+            "dataType": "System.String, System.Private.CoreLib"
+          },
+          {
+            "columnName": "OT Losses",
+            "dataType": "System.String, System.Private.CoreLib"
+          },
+          {
+            "columnName": "Win %",
+            "dataType": "System.String, System.Private.CoreLib"
+          },
+          {
+            "columnName": "Goals For (GF)",
+            "dataType": "System.String, System.Private.CoreLib"
+          },
+          {
+            "columnName": "Goals Against (GA)",
+            "dataType": "System.String, System.Private.CoreLib"
+          },
+          {
+            "columnName": "+ / -",
+            "dataType": "System.String, System.Private.CoreLib"
+          }
+        ]
+      },
+      "entityAssemblyKey": {
+        "name": "Studio.Generated.TypedDataTable2",
+        "hash": "NExtractDataGeneric`1_2|DataTable|1vU40Ij9EVzdByL2OErsCS6gqm6tRVXQvquRj7REY",
+        "assemblyName": "Studio.Generated.TypedDataTable2"
+      }
+    }
+  ]
+}

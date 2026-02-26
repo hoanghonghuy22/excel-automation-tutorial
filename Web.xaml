@@ -1,0 +1,203 @@
+<Activity mc:Ignorable="sap sap2010" x:Class="Edge" sap2010:ExpressionActivityEditor.ExpressionActivityEditor="C#" sap2010:WorkflowViewState.IdRef="ActivityBuilder_1" xmlns="http://schemas.microsoft.com/netfx/2009/xaml/activities" xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006" xmlns:sap="http://schemas.microsoft.com/netfx/2009/xaml/activities/presentation" xmlns:sap2010="http://schemas.microsoft.com/netfx/2010/xaml/activities/presentation" xmlns:scg="clr-namespace:System.Collections.Generic;assembly=System.Private.CoreLib" xmlns:sco="clr-namespace:System.Collections.ObjectModel;assembly=System.Private.CoreLib" xmlns:sd="clr-namespace:System.Drawing;assembly=System.Drawing.Common" xmlns:sd1="clr-namespace:System.Drawing;assembly=System.Drawing.Primitives" xmlns:sd2="clr-namespace:System.Data;assembly=Studio.Generated.TypedDataTable2" xmlns:sd3="clr-namespace:System.Data;assembly=System.Data.Common" xmlns:ui="http://schemas.uipath.com/workflow/activities" xmlns:uix="http://schemas.uipath.com/workflow/activities/uix" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <TextExpression.NamespacesForImplementation>
+    <sco:Collection x:TypeArguments="x:String">
+      <x:String>System.Activities</x:String>
+      <x:String>System.Activities.Statements</x:String>
+      <x:String>System.Activities.Expressions</x:String>
+      <x:String>System.Activities.Validation</x:String>
+      <x:String>System.Activities.XamlIntegration</x:String>
+      <x:String>Microsoft.VisualBasic</x:String>
+      <x:String>Microsoft.VisualBasic.Activities</x:String>
+      <x:String>System</x:String>
+      <x:String>System.Collections</x:String>
+      <x:String>System.Collections.Generic</x:String>
+      <x:String>System.Collections.ObjectModel</x:String>
+      <x:String>System.Data</x:String>
+      <x:String>System.Diagnostics</x:String>
+      <x:String>System.Linq</x:String>
+      <x:String>System.Net.Mail</x:String>
+      <x:String>System.Xml</x:String>
+      <x:String>System.Text</x:String>
+      <x:String>System.Xml.Linq</x:String>
+      <x:String>UiPath.Core</x:String>
+      <x:String>UiPath.Core.Activities</x:String>
+      <x:String>System.Windows.Markup</x:String>
+      <x:String>GlobalVariablesNamespace</x:String>
+      <x:String>GlobalConstantsNamespace</x:String>
+      <x:String>System.Drawing</x:String>
+      <x:String>System.Runtime.Serialization</x:String>
+      <x:String>UiPath.UIAutomationNext.Enums</x:String>
+      <x:String>UiPath.UIAutomationCore.Contracts</x:String>
+      <x:String>UiPath.UIAutomationNext.Models</x:String>
+      <x:String>UiPath.UIAutomationNext.Activities</x:String>
+      <x:String>UiPath.Shared.Activities</x:String>
+      <x:String>UiPath.Platform.ObjectLibrary</x:String>
+      <x:String>UiPath.Platform.SyncObjects</x:String>
+      <x:String>System.ComponentModel</x:String>
+      <x:String>System.Xml.Serialization</x:String>
+      <x:String>UiPath.UIAutomationNext.Models.ExtractData</x:String>
+      <x:String>UiPath.Excel</x:String>
+      <x:String>UiPath.Excel.Activities</x:String>
+      <x:String>System.Reflection</x:String>
+      <x:String>System.Windows.Documents</x:String>
+      <x:String>System.Windows.Media.Animation</x:String>
+      <x:String>System.Windows</x:String>
+      <x:String>System.Windows.Threading</x:String>
+      <x:String>System.Linq.Expressions</x:String>
+    </sco:Collection>
+  </TextExpression.NamespacesForImplementation>
+  <TextExpression.ReferencesForImplementation>
+    <sco:Collection x:TypeArguments="AssemblyReference">
+      <AssemblyReference>Microsoft.CSharp</AssemblyReference>
+      <AssemblyReference>Microsoft.VisualBasic</AssemblyReference>
+      <AssemblyReference>System</AssemblyReference>
+      <AssemblyReference>System.Activities</AssemblyReference>
+      <AssemblyReference>System.ComponentModel.TypeConverter</AssemblyReference>
+      <AssemblyReference>System.Core</AssemblyReference>
+      <AssemblyReference>System.Data</AssemblyReference>
+      <AssemblyReference>System.Data.Common</AssemblyReference>
+      <AssemblyReference>System.Linq</AssemblyReference>
+      <AssemblyReference>System.Net.Mail</AssemblyReference>
+      <AssemblyReference>System.ObjectModel</AssemblyReference>
+      <AssemblyReference>System.Private.CoreLib</AssemblyReference>
+      <AssemblyReference>System.Runtime.Serialization</AssemblyReference>
+      <AssemblyReference>System.ServiceModel</AssemblyReference>
+      <AssemblyReference>System.ServiceModel.Activities</AssemblyReference>
+      <AssemblyReference>System.Xaml</AssemblyReference>
+      <AssemblyReference>System.Xml</AssemblyReference>
+      <AssemblyReference>System.Xml.Linq</AssemblyReference>
+      <AssemblyReference>UiPath.System.Activities</AssemblyReference>
+      <AssemblyReference>UiPath.UiAutomation.Activities</AssemblyReference>
+      <AssemblyReference>UiPath.Studio.Constants</AssemblyReference>
+      <AssemblyReference>System.Drawing.Primitives</AssemblyReference>
+      <AssemblyReference>System.Drawing.Common</AssemblyReference>
+      <AssemblyReference>System.Private.ServiceModel</AssemblyReference>
+      <AssemblyReference>System.Private.DataContractSerialization</AssemblyReference>
+      <AssemblyReference>System.Runtime.Serialization.Formatters</AssemblyReference>
+      <AssemblyReference>System.Runtime.Serialization.Primitives</AssemblyReference>
+      <AssemblyReference>UiPath.UIAutomationNext</AssemblyReference>
+      <AssemblyReference>UiPath.UIAutomationCore</AssemblyReference>
+      <AssemblyReference>UiPath.UIAutomationNext.Activities</AssemblyReference>
+      <AssemblyReference>UiPath.OCR.Activities</AssemblyReference>
+      <AssemblyReference>UiPath.Excel.Activities</AssemblyReference>
+      <AssemblyReference>UiPath.Platform</AssemblyReference>
+      <AssemblyReference>System.ComponentModel.EventBasedAsync</AssemblyReference>
+      <AssemblyReference>PresentationFramework</AssemblyReference>
+      <AssemblyReference>WindowsBase</AssemblyReference>
+      <AssemblyReference>System.ComponentModel</AssemblyReference>
+      <AssemblyReference>System.ComponentModel.Primitives</AssemblyReference>
+      <AssemblyReference>System.Private.Xml</AssemblyReference>
+      <AssemblyReference>Studio.Generated.TypedDataTable1</AssemblyReference>
+      <AssemblyReference>UiPath.Excel.Activities.Design</AssemblyReference>
+      <AssemblyReference>UiPath.Excel</AssemblyReference>
+      <AssemblyReference>System.Reflection.DispatchProxy</AssemblyReference>
+      <AssemblyReference>System.Reflection.TypeExtensions</AssemblyReference>
+      <AssemblyReference>System.Reflection.Metadata</AssemblyReference>
+      <AssemblyReference>System.Reflection.MetadataLoadContext</AssemblyReference>
+      <AssemblyReference>PresentationCore</AssemblyReference>
+      <AssemblyReference>PresentationUI</AssemblyReference>
+      <AssemblyReference>System.Windows.Presentation</AssemblyReference>
+      <AssemblyReference>System.Console</AssemblyReference>
+      <AssemblyReference>System.Security.Permissions</AssemblyReference>
+      <AssemblyReference>System.Configuration.ConfigurationManager</AssemblyReference>
+      <AssemblyReference>System.Memory</AssemblyReference>
+      <AssemblyReference>System.Private.Uri</AssemblyReference>
+      <AssemblyReference>System.Data.SqlClient</AssemblyReference>
+      <AssemblyReference>System.Linq.Expressions</AssemblyReference>
+      <AssemblyReference>Studio.Generated.TypedDataTable2</AssemblyReference>
+    </sco:Collection>
+  </TextExpression.ReferencesForImplementation>
+  <Sequence DisplayName="Web" sap:VirtualizedContainerService.HintSize="1216,584.6566666666666" sap2010:WorkflowViewState.IdRef="Sequence_1">
+    <Sequence.Variables>
+      <Variable x:TypeArguments="sd2:DataTable2" Name="extractedDataTable" />
+    </Sequence.Variables>
+    <sap:WorkflowViewStateService.ViewState>
+      <scg:Dictionary x:TypeArguments="x:String, x:Object">
+        <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+      </scg:Dictionary>
+    </sap:WorkflowViewStateService.ViewState>
+    <uix:NApplicationCard AttachMode="ByInstance" DisplayName="Web Hockey Teams Forms, Searching and Pagina" HealingAgentBehavior="Job" sap:VirtualizedContainerService.HintSize="450,57" sap2010:WorkflowViewState.IdRef="NApplicationCard_1" InteractionMode="DebuggerApi" ScopeGuid="2e7b543c-3a28-4803-972f-390c607f0e1c" Version="V2">
+      <uix:NApplicationCard.Body>
+        <ActivityAction x:TypeArguments="x:Object">
+          <ActivityAction.Argument>
+            <DelegateInArgument x:TypeArguments="x:Object" Name="WSSessionData" />
+          </ActivityAction.Argument>
+          <Sequence DisplayName="Do" sap:VirtualizedContainerService.HintSize="450,194" sap2010:WorkflowViewState.IdRef="Sequence_2">
+            <sap:WorkflowViewStateService.ViewState>
+              <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+              </scg:Dictionary>
+            </sap:WorkflowViewStateService.ViewState>
+            <uix:NExtractDataGeneric x:TypeArguments="sd2:DataTable2" ExtractDataSettings="{x:Null}" ContinueOnError="True" DisplayName="Extract Table Data 'Team Name Year Wins Los…'" ExtractMetadata="&lt;extract-table get_columns_name='1' get_empty_columns='1' columns_name_source='Longest'&gt;&lt;column name='Team Name' attr='fulltext' /&gt;&lt;column name='Year' attr='fulltext' /&gt;&lt;column name='Wins' attr='fulltext' /&gt;&lt;column name='Losses' attr='fulltext' /&gt;&lt;column name='OT Losses' attr='fulltext' /&gt;&lt;column name='Win %' attr='fulltext' /&gt;&lt;column name='Goals For (GF)' attr='fulltext' /&gt;&lt;column name='Goals Against (GA)' attr='fulltext' /&gt;&lt;column name='+ / -' attr='fulltext' /&gt;&lt;/extract-table&gt;" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="416,134" sap2010:WorkflowViewState.IdRef="NExtractDataGeneric`1_2" LimitExtractionTo="None" MaximumResults="0" ScopeIdentifier="2e7b543c-3a28-4803-972f-390c607f0e1c" Version="V5">
+              <uix:NExtractDataGeneric.ExtractedData>
+                <OutArgument x:TypeArguments="sd2:DataTable2">
+                  <CSharpReference x:TypeArguments="sd2:DataTable2" sap2010:WorkflowViewState.IdRef="CSharpReference`1_3">extractedDataTable</CSharpReference>
+                </OutArgument>
+              </uix:NExtractDataGeneric.ExtractedData>
+              <uix:NExtractDataGeneric.Target>
+                <uix:TargetAnchorable BrowserURL="https://www.scrapethissite.com/pages/forms/" ContentHash="0F9XNwuvoECzktSLpTEHHA" DesignTimeRectangle="383, 458, 1140, 962" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;webctrl tag='TABLE' /&gt;" Guid="e26c9005-45ca-4c3d-9697-6627af7e7631" InformativeScreenshot="a69b0a6e7200f68109435b1b1b31ab49.jpg" Reference="gi4MXepyFUWvfN-s_ENmLw/1f6KCQPchE-c4WthjYro3Q" ScopeSelectorArgument="&lt;html app='chrome.exe' title='Hockey Teams: Forms, Searching and Pagination | Scrape This Site | A public sandbox for learning web scraping' /&gt;" SearchSteps="Selector" Version="V6" WaitForReadyArgument="Interactive" />
+              </uix:NExtractDataGeneric.Target>
+            </uix:NExtractDataGeneric>
+          </Sequence>
+        </ActivityAction>
+      </uix:NApplicationCard.Body>
+      <uix:NApplicationCard.OCREngine>
+        <ActivityFunc x:TypeArguments="sd:Image, scg:IEnumerable(scg:KeyValuePair(sd1:Rectangle, x:String))">
+          <ActivityFunc.Argument>
+            <DelegateInArgument x:TypeArguments="sd:Image" Name="Image" />
+          </ActivityFunc.Argument>
+        </ActivityFunc>
+      </uix:NApplicationCard.OCREngine>
+      <uix:NApplicationCard.TargetApp>
+        <uix:TargetApp Area="613, 106, 945, 864" BrowserType="Chrome" ContentHash="YMmYZdBi0kaNH9wmVB1X2w" IconBase64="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" InformativeScreenshot="356696787c4a806a8d2ccb7279a6662b.jpg" Reference="gi4MXepyFUWvfN-s_ENmLw/V1NOi1DR7UO93_-WTf2fzQ" Selector="&lt;html app='chrome.exe' title='Hockey Teams: Forms, Searching and Pagination | Scrape This Site | A public sandbox for learning web scraping' /&gt;" Url="https://www.scrapethissite.com/pages/forms/" Version="V2">
+          <uix:TargetApp.Arguments>
+            <InArgument x:TypeArguments="x:String" />
+          </uix:TargetApp.Arguments>
+          <uix:TargetApp.WorkingDirectory>
+            <InArgument x:TypeArguments="x:String" />
+          </uix:TargetApp.WorkingDirectory>
+        </uix:TargetApp>
+      </uix:NApplicationCard.TargetApp>
+      <sap:WorkflowViewStateService.ViewState>
+        <scg:Dictionary x:TypeArguments="x:String, x:Object">
+          <x:Boolean x:Key="IsExpanded">False</x:Boolean>
+          <x:Boolean x:Key="IsPinned">False</x:Boolean>
+        </scg:Dictionary>
+      </sap:WorkflowViewStateService.ViewState>
+    </uix:NApplicationCard>
+    <ui:ExcelApplicationScope Password="{x:Null}" SensitivityLabel="{x:Null}" DisplayName="Excel Application Scope" sap:VirtualizedContainerService.HintSize="450,48" sap2010:WorkflowViewState.IdRef="ExcelApplicationScope_1" InstanceCachePeriod="3000" SensitivityOperation="None" WorkbookPath="Data\\Output\\text.xlsx">
+      <ui:ExcelApplicationScope.Body>
+        <ActivityAction x:TypeArguments="ui:WorkbookApplication">
+          <ActivityAction.Argument>
+            <DelegateInArgument x:TypeArguments="ui:WorkbookApplication" Name="ExcelWorkbookScope" />
+          </ActivityAction.Argument>
+          <Sequence DisplayName="Do" sap:VirtualizedContainerService.HintSize="450,171" sap2010:WorkflowViewState.IdRef="Sequence_3">
+            <sap:WorkflowViewStateService.ViewState>
+              <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+              </scg:Dictionary>
+            </sap:WorkflowViewStateService.ViewState>
+            <ui:ExcelWriteRange AddHeaders="True" DisplayName="Write Range" sap:VirtualizedContainerService.HintSize="416,111" sap2010:WorkflowViewState.IdRef="ExcelWriteRange_1" SheetName="Sheet1">
+              <ui:ExcelWriteRange.DataTable>
+                <InArgument x:TypeArguments="sd3:DataTable">
+                  <CSharpValue x:TypeArguments="sd3:DataTable" sap2010:WorkflowViewState.IdRef="CSharpValue`1_3">extractedDataTable</CSharpValue>
+                </InArgument>
+              </ui:ExcelWriteRange.DataTable>
+              <ui:ExcelWriteRange.StartingCell>
+                <InArgument x:TypeArguments="x:String">
+                  <Literal x:TypeArguments="x:String" Value="" />
+                </InArgument>
+              </ui:ExcelWriteRange.StartingCell>
+            </ui:ExcelWriteRange>
+          </Sequence>
+        </ActivityAction>
+      </ui:ExcelApplicationScope.Body>
+      <sap:WorkflowViewStateService.ViewState>
+        <scg:Dictionary x:TypeArguments="x:String, x:Object">
+          <x:Boolean x:Key="IsExpanded">False</x:Boolean>
+          <x:Boolean x:Key="IsPinned">False</x:Boolean>
+        </scg:Dictionary>
+      </sap:WorkflowViewStateService.ViewState>
+    </ui:ExcelApplicationScope>
+  </Sequence>
+</Activity>
